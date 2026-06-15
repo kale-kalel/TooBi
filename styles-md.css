@@ -1,0 +1,65 @@
+@media (min-width: 768px) and (max-width: 991px) {
+    
+    /* GENERAL */
+    
+    
+    /* SECTION HERO */
+    .brand-middle {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .navbar {
+        position: relative;
+    }
+    
+    .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        z-index: 1000;
+    }
+    
+    .hero-contain {
+        height: 400px;
+    }
+    
+    .hero-contain h1 {
+        font-size: 30px;
+    }
+    
+    /* SECTION MEMORIES */
+    .timeline-hero-section {
+        height: 320px;
+    }
+    
+    .timeline-wrapper {
+        grid-auto-rows: auto;
+    }
+
+    .timeline-card img {
+        height: 82%;
+    }
+    
+    .empty-img {
+        height: 82%;
+    }
+    
+    .card-label {
+        height: 18%;
+        font-size: 12px;
+    }
+    
+    /* SECTION FAQS */
+    .section-faq-hero h1{
+        font-size: 54px;
+    }
+    
+    .faq-body-contain {
+        padding-top: 50px;
+    }
+
+}
